@@ -23,7 +23,7 @@ export default function IntroductionSection() {
         <div className="mb-14">
           <Reveal>
             <p className="text-[#16a34a] text-xs font-semibold uppercase tracking-widest mb-3">
-              Introduction to Vicmar Homes
+              Vicmar Homes
             </p>
           </Reveal>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
